@@ -2,7 +2,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 const config = {
-  SESSION_ID:        process.env.SESSION_ID        || 'HansTz&7DJh3ArD#PdbjSrSN6TSFdlwPFHxXZRH94cXUNWnWJCcH5HfoyoE',
+  SESSION_ID:        process.env.SESSION_ID        || 'HansTz&2SoVnBpA#xW2QglJdimTGQK5vLMZZEof6xnBdZ-ftts4OKkXbR_0',
   PREFIX:            process.env.PREFIX            || '.',
   MODE:              process.env.MODE              || 'public',
   OWNER_NAME:        process.env.OWNER_NAME        || '©HansTz',
